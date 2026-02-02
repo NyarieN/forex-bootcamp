@@ -1,0 +1,300 @@
+/* Bootcamp register page — separate from main styles (bootcamp-register.css) */
+
+.register-page {
+    padding: 120px 0 80px;
+    min-height: 100vh;
+    position: relative;
+    z-index: 1;
+}
+
+.register-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.register-title {
+    font-family: var(--font-heading);
+    font-size: clamp(2rem, 4vw, 3rem);
+    color: var(--white);
+    margin-bottom: 0.5rem;
+}
+
+.register-sub {
+    color: var(--gray-text);
+    font-size: 1.1rem;
+}
+
+.register-layout {
+    display: grid;
+    grid-template-columns: 340px 1fr;
+    gap: 2.5rem;
+    align-items: start;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+@media (max-width: 900px) {
+    .register-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .banking-card {
+        order: 1;
+    }
+
+    .form-wrap {
+        order: 2;
+    }
+}
+
+/* Banking card */
+.banking-card {
+    background: var(--black-light);
+    border: 1px solid rgba(196, 30, 58, 0.25);
+    border-radius: 8px;
+    padding: 1.5rem;
+    position: sticky;
+    top: 100px;
+}
+
+.banking-title {
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
+    color: var(--red);
+    margin-bottom: 0.5rem;
+    letter-spacing: 0.1em;
+}
+
+.banking-note {
+    color: var(--gray-text);
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+}
+
+.banking-details {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.bank-row {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.bank-label {
+    flex: 0 0 120px;
+    font-size: 0.8rem;
+    color: var(--gray-text);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.bank-value {
+    flex: 1;
+    min-width: 0;
+    font-family: var(--font-display);
+    font-size: 0.95rem;
+    color: var(--white);
+    word-break: break-all;
+}
+
+.bank-ref {
+    color: var(--red);
+    font-size: 0.85rem;
+}
+
+.copy-btn {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.75rem;
+    background: rgba(196, 30, 58, 0.2);
+    border: 1px solid var(--red);
+    color: var(--red);
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-weight: 600;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.copy-btn:hover {
+    background: var(--red);
+    color: var(--white);
+}
+
+.banking-footer {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(196, 30, 58, 0.15);
+    font-size: 0.85rem;
+    color: var(--gray-text);
+}
+
+/* Form */
+.form-wrap {
+    background: var(--black-light);
+    border: 1px solid rgba(196, 30, 58, 0.2);
+    border-radius: 8px;
+    padding: 2rem;
+}
+
+.register-form .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+@media (max-width: 600px) {
+    .register-form .form-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+.register-form .form-group {
+    margin-bottom: 1.25rem;
+}
+
+.register-form label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--gray-text);
+    margin-bottom: 0.4rem;
+    letter-spacing: 0.05em;
+}
+
+.register-form input[type="text"],
+.register-form input[type="email"],
+.register-form input[type="tel"] {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    background: var(--black);
+    border: 1px solid rgba(196, 30, 58, 0.3);
+    border-radius: 4px;
+    color: var(--white);
+    font-family: var(--font-body);
+    font-size: 1rem;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.register-form input:focus {
+    outline: none;
+    border-color: var(--red);
+    box-shadow: 0 0 0 2px rgba(196, 30, 58, 0.2);
+}
+
+.register-form input::placeholder {
+    color: var(--gray-text);
+    opacity: 0.7;
+}
+
+.register-form input[readonly] {
+    opacity: 0.8;
+    cursor: default;
+}
+
+/* File upload */
+.file-upload {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.75rem 1rem;
+    background: var(--black);
+    border: 1px dashed rgba(196, 30, 58, 0.4);
+    border-radius: 4px;
+    cursor: pointer;
+    transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.file-upload:hover {
+    border-color: var(--red);
+    background: rgba(196, 30, 58, 0.05);
+}
+
+.file-upload input[type="file"] {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.file-label {
+    font-size: 0.9rem;
+    color: var(--red);
+}
+
+.file-name {
+    font-size: 0.85rem;
+    color: var(--gray-text);
+    margin-left: auto;
+}
+
+.form-hint {
+    font-size: 0.8rem;
+    color: var(--gray-text);
+    margin-top: 0.4rem;
+}
+
+.form-actions {
+    margin-top: 1.5rem;
+}
+
+.btn-submit {
+    width: 100%;
+    max-width: 320px;
+}
+
+.btn-submit:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Success / Error messages */
+.success-message,
+.error-message {
+    padding: 2rem;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.success-message {
+    background: rgba(0, 128, 0, 0.1);
+    border: 1px solid rgba(0, 200, 0, 0.3);
+}
+
+.success-icon {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 1rem;
+    background: var(--red);
+    color: var(--white);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.success-message h3 {
+    font-family: var(--font-heading);
+    color: var(--white);
+    margin-bottom: 0.5rem;
+}
+
+.success-message p {
+    color: var(--gray-text);
+    margin-bottom: 1rem;
+}
+
+.error-message {
+    background: rgba(196, 30, 58, 0.1);
+    border: 1px solid rgba(196, 30, 58, 0.3);
+}
+
+.error-message p {
+    color: var(--red-bright);
+}

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Member Access | Forex Bootcamp — ONG_SLEEZY × TECHNICAL WEALTH</title>
+    <link rel="stylesheet" href="css/bootcampstyle.css">
+    <link rel="stylesheet" href="css/bootcamp-member-access.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800;900&family=Rajdhani:wght@400;500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="grid-bg" aria-hidden="true"></div>
+    <div class="noise-overlay" aria-hidden="true"></div>
+
+    <nav class="navbar scrolled" id="navbar">
+        <div class="container nav-inner">
+            <a href="index.html" class="logo">
+                <span class="logo-mark"></span>
+                <span class="logo-text">BOOTCAMP</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="register.html">Register</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <main class="member-page">
+        <div class="container">
+            <header class="member-header reveal">
+                <p class="section-eyebrow">Members Only</p>
+                <h1 class="member-title">Access Live & Links</h1>
+                <p class="member-sub">Registered bootcamp members only. Enter the email you used to register.</p>
+            </header>
+
+            <div id="gateForm" class="gate-form-wrap reveal">
+                <form id="memberGateForm" class="member-gate-form">
+                    <div class="form-group">
+                        <label for="memberEmail">Registered Email *</label>
+                        <input type="email" id="memberEmail" name="email" required placeholder="you@example.com">
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-lg btn-full" id="gateSubmitBtn">
+                        <span>Verify & Get Access</span>
+                        <span class="btn-shine"></span>
+                    </button>
+                </form>
+                <p class="gate-hint">Only fully registered members (payment + POP received) can access the live links.</p>
+            </div>
+
+            <div id="accessGranted" class="access-granted reveal" hidden>
+                <div class="access-badge">✓ Member verified</div>
+                <h2 class="access-title">Your access links</h2>
+                <p class="access-desc">Use these links to join live sessions. Do not share with non-members.</p>
+                <div class="links-list">
+                    <div class="link-card">
+                        <span class="link-label">Live Trading (Zoom)</span>
+                        <a href="#" id="liveZoomLink" class="link-url" target="_blank" rel="noopener">Join Live</a>
+                    </div>
+                    <div class="link-card">
+                        <span class="link-label">Lessons / Weekend Synthetics</span>
+                        <a href="#" id="lessonsLink" class="link-url" target="_blank" rel="noopener">Access</a>
+                    </div>
+                </div>
+                <p class="access-note">Links are updated by the hosts. If a link doesn’t work, contact 068 548 4362 or 079 771 0849.</p>
+            </div>
+
+            <div id="accessDenied" class="access-denied reveal" hidden>
+                <div class="denied-icon">✕</div>
+                <h2>Not found</h2>
+                <p>No registration found for this email, or payment is still pending. Register and upload your POP first.</p>
+                <a href="register.html" class="btn btn-outline">Go to Registration</a>
+            </div>
+
+            <div id="accessError" class="access-error reveal" hidden>
+                <p id="accessErrorText"></p>
+                <button type="button" class="btn btn-outline" id="retryBtn">Try again</button>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <p class="footer-logo">ONG_SLEEZY × TECHNICAL WEALTH</p>
+                <p class="footer-copy">Forex Bootcamp. Red · White · Black.</p>
+                <nav class="footer-nav">
+                    <a href="index.html">Home</a>
+                    <a href="register.html">Register</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+    <script src="js/member-access.js"></script>
+</body>
+</html>

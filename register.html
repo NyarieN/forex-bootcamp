@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | Forex Bootcamp — ONG_SLEEZY × TECHNICAL WEALTH</title>
+    <link rel="stylesheet" href="css/bootcampstyle.css">
+    <link rel="stylesheet" href="css/bootcamp-register.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800;900&family=Rajdhani:wght@400;500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="grid-bg" aria-hidden="true"></div>
+    <div class="noise-overlay" aria-hidden="true"></div>
+
+    <nav class="navbar scrolled" id="navbar">
+        <div class="container nav-inner">
+            <a href="index.html" class="logo">
+                <span class="logo-mark"></span>
+                <span class="logo-text">BOOTCAMP</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#pricing">Pricing</a></li>
+                <li><a href="member-access.html">Member Access</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <main class="register-page">
+        <div class="container">
+            <header class="register-header reveal">
+                <p class="section-eyebrow">Registration</p>
+                <h1 class="register-title">Join the Bootcamp</h1>
+                <p class="register-sub">R3 000 per person. Pay, upload your proof of payment, and you're in.</p>
+            </header>
+
+            <div class="register-layout">
+                <!-- Banking details (always visible) -->
+                <aside class="banking-card reveal">
+                    <h2 class="banking-title">Banking Details</h2>
+                    <p class="banking-note">Pay <strong>R3 000</strong> and use your name + cell as reference.</p>
+                    <div class="banking-details">
+                        <div class="bank-row">
+                            <span class="bank-label">Bank</span>
+                            <span class="bank-value" id="bankName">[Your Bank Name]</span>
+                            <button type="button" class="copy-btn" data-copy="bankName" aria-label="Copy">Copy</button>
+                        </div>
+                        <div class="bank-row">
+                            <span class="bank-label">Account Name</span>
+                            <span class="bank-value" id="accountName">[Account Name]</span>
+                            <button type="button" class="copy-btn" data-copy="accountName" aria-label="Copy">Copy</button>
+                        </div>
+                        <div class="bank-row">
+                            <span class="bank-label">Account Number</span>
+                            <span class="bank-value" id="accountNumber">[Account Number]</span>
+                            <button type="button" class="copy-btn" data-copy="accountNumber" aria-label="Copy">Copy</button>
+                        </div>
+                        <div class="bank-row">
+                            <span class="bank-label">Branch Code</span>
+                            <span class="bank-value" id="branchCode">[Branch Code]</span>
+                            <button type="button" class="copy-btn" data-copy="branchCode" aria-label="Copy">Copy</button>
+                        </div>
+                        <div class="bank-row">
+                            <span class="bank-label">Reference</span>
+                            <span class="bank-value bank-ref">Your name + cell number</span>
+                        </div>
+                    </div>
+                    <p class="banking-footer">After payment, upload your proof of payment (POP) below.</p>
+                </aside>
+
+                <!-- Registration form -->
+                <div class="form-wrap reveal">
+                    <form id="registerForm" class="register-form" enctype="multipart/form-data">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="fullName">Full Name *</label>
+                                <input type="text" id="fullName" name="fullName" required placeholder="Your full name">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" required placeholder="you@example.com">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="cell">Cell Number *</label>
+                                <input type="tel" id="cell" name="cell" required placeholder="068 548 4362">
+                            </div>
+                            <div class="form-group">
+                                <label for="reference">Payment Reference (name + cell)</label>
+                                <input type="text" id="reference" name="reference" placeholder="Same as your name + cell" readonly>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="pop">Proof of Payment (POP) *</label>
+                            <div class="file-upload">
+                                <input type="file" id="pop" name="pop" accept="image/*,.pdf" required>
+                                <span class="file-label">Choose file (image or PDF)</span>
+                                <span class="file-name" id="fileName">No file chosen</span>
+                            </div>
+                            <p class="form-hint">Upload a screenshot or PDF of your payment. Max 5MB.</p>
+                        </div>
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary btn-lg btn-submit" id="submitBtn">
+                                <span>Complete Registration</span>
+                                <span class="btn-shine"></span>
+                            </button>
+                        </div>
+                    </form>
+
+                    <div id="successMessage" class="success-message" hidden>
+                        <div class="success-icon">✓</div>
+                        <h3>You're registered!</h3>
+                        <p>We've received your registration and proof of payment. You now have full access to the bootcamp.</p>
+                        <a href="member-access.html" class="btn btn-primary">Go to Member Access</a>
+                    </div>
+
+                    <div id="errorMessage" class="error-message" hidden>
+                        <p id="errorText"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <p class="footer-logo">ONG_SLEEZY × TECHNICAL WEALTH</p>
+                <p class="footer-copy">Forex Bootcamp. Red · White · Black.</p>
+                <nav class="footer-nav">
+                    <a href="index.html">Home</a>
+                    <a href="member-access.html">Member Access</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+    <script src="js/register.js"></script>
+</body>
+</html>
