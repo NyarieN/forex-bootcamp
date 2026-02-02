@@ -18,7 +18,7 @@
 
     if (!form) return;
 
-    // API base: same origin when served from server
+    // Same origin when served from Render (or local server)
     const API_BASE = window.API_BASE || '';
 
     // Email format validation (must look like user@domain.tld)

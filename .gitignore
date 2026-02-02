@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+server/node_modules/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Excel & uploads (sensitive / generated)
+bootcamp.xlsx
+server/uploads/*
+!server/uploads/.gitkeep
+server/data/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo

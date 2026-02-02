@@ -1,0 +1,11 @@
+# Render Blueprint: one Web Service (frontend + backend)
+# https://render.com/docs/blueprint-spec
+services:
+  - type: web
+    name: forex-bootcamp
+    runtime: node
+    buildCommand: cd server && npm install
+    startCommand: cd server && node server.js
+    envVars:
+      - key: NODE_VERSION
+        value: 18

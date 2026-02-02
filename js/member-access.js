@@ -14,6 +14,7 @@
     const liveZoomLink = document.getElementById('liveZoomLink');
     const lessonsLink = document.getElementById('lessonsLink');
 
+    // Same origin when served from Render (or local server)
     const API_BASE = window.API_BASE || '';
 
     function showPanel(panel) {

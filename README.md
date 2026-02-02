@@ -117,4 +117,12 @@ forex-bootcamp/
 
 ---
 
+---
+
+## Deploy (Render only)
+
+Deploy the full app (frontend + backend) on **Render** as one Web Service. See **[DEPLOY.md](DEPLOY.md)** for steps (push to [GitHub](https://github.com/NyarieN/forex-bootcamp), then connect the repo to Render). Optional: use the **Blueprint** and `render.yaml` for one-click setup.
+
+---
+
 Contacts on site: **068 548 4362** | **079 771 0849**
